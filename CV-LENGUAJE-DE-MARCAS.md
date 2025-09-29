@@ -1,6 +1,6 @@
 # CV
 ## Formación profesional
-* Grado superior en *documentación y administración sanitaria.*
+* Grado superior en **documentación y administración sanitaria.**
 * Grado superior en desarrollo de aplicaciones multiplataforma.
 - Actualmente cursando el grado superior de aplicaciones web.
 
